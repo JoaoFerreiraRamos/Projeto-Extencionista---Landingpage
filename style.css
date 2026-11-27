@@ -94,7 +94,6 @@ h2 { margin-bottom: 0; font-family: var(--font-display); font-size: clamp(36px, 
 .category-shade { position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(22, 16, 14, .62)); }
 .category-number { position: absolute; top: 15px; left: 15px; color: rgba(255,255,255,.9); font-size: 9px; font-weight: 600; letter-spacing: .12em; }
 .category-label { position: absolute; right: 16px; bottom: 17px; left: 16px; display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .12em; }
-.category-arrow { display: grid; width: 29px; height: 29px; place-items: center; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; font-size: 13px; }
 
 /* Produtos em destaque: sem preço ou dados de composição não informados */
 .collection { background: #fff; }
@@ -209,7 +208,6 @@ h2 { margin-bottom: 0; font-family: var(--font-display); font-size: clamp(36px, 
   .category-card--large { grid-column: span 1; }
   .category-label { right: 9px; bottom: 10px; left: 9px; font-size: 8px; letter-spacing: .08em; }
   .category-number { top: 10px; left: 10px; }
-  .category-arrow { width: 25px; height: 25px; flex: 0 0 auto; }
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 27px 10px; }
   .product-photo { aspect-ratio: 3 / 4; }
   .product-info { align-items: flex-start; flex-direction: column; gap: 8px; padding-top: 11px; }
